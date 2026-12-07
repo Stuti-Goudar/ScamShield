@@ -1,13 +1,17 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>ScamShield | Your Cyber Safety Assistant</title>
+    <title>ScamShield | Cyber Safety Chatbot</title>
 
-    <meta name="description" content="ScamShield is an interactive cyber safety chatbot that helps users identify online scams and stay safe on the internet.">
+    <meta name="description"
+        content="ScamShield is an interactive cyber safety chatbot that helps people identify online scams and stay safe digitally.">
+
+    <meta name="theme-color" content="#080d19">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -62,9 +66,7 @@
 
                 <div class="bot-info">
 
-                    <div class="bot-avatar">
-                        🛡️
-                    </div>
+                    <div class="bot-avatar">🛡️</div>
 
                     <div>
                         <h3>ScamShield Assistant</h3>
@@ -73,7 +75,10 @@
 
                 </div>
 
-                <button id="clearBtn" class="clear-btn" type="button">
+                <button
+                    id="clearBtn"
+                    class="clear-btn"
+                    type="button">
                     ↻ Clear chat
                 </button>
 
@@ -85,15 +90,12 @@
                 id="chatMessages"
                 class="chat-messages"
                 aria-live="polite"
-                aria-label="Chat conversation"
-            >
+                aria-label="Chat conversation">
 
                 <!-- WELCOME MESSAGE -->
-                <div class="message bot">
+                <div class="message bot" id="welcomeMessage">
 
-                    <div class="message-avatar">
-                        🛡️
-                    </div>
+                    <div class="message-avatar">🛡️</div>
 
                     <div class="message-content">
                         Hello! Welcome to ScamShield. 👋
@@ -149,14 +151,31 @@
                     placeholder="Ask anything about cyber safety..."
                     autocomplete="off"
                     aria-label="Type your question"
-                    required
-                >
+                    maxlength="500"
+                    required>
 
-                <button type="submit" aria-label="Send message">
+                <button
+                    type="submit"
+                    aria-label="Send message">
                     ➤
                 </button>
 
             </form>
+
+
+            <!-- SECURITY DISCLAIMER -->
+            <p style="
+                text-align: center;
+                color: #91a0b8;
+                font-size: 11px;
+                padding: 10px 15px 15px;
+                line-height: 1.6;">
+
+                🔐 ScamShield provides cybersecurity awareness
+                information. Never share your OTP, PIN or password
+                with anyone.
+
+            </p>
 
         </div>
 
@@ -224,7 +243,16 @@
         <p>
             In India, report cyber financial fraud by calling
             <span>1930</span> or visiting
-            <span>cybercrime.gov.in</span>.
+
+            <a
+                href="https://cybercrime.gov.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="color: #35d6b0;">
+
+                cybercrime.gov.in
+
+            </a>.
         </p>
 
         <p>
@@ -234,9 +262,9 @@
     </footer>
 
 
-    <!-- JAVASCRIPT -->
+    <!-- JAVASCRIPT CONNECTION -->
     <script src="script.js"></script>
 
 </body>
-</html>
 
+</html>
