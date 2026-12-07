@@ -1,1 +1,242 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScamShield | Your Cyber Safety Assistant</title>
+
+    <meta name="description" content="ScamShield is an interactive cyber safety chatbot that helps users identify online scams and stay safe on the internet.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <div class="logo">
+                <div class="logo-icon">🛡️</div>
+                Scam<span>Shield</span>
+            </div>
+
+            <div class="status">
+                ● Cyber Safety Assistant
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero container">
+
+        <div class="hero-tag">
+            🛡️ YOUR DIGITAL SAFETY PARTNER
+        </div>
+
+        <h1>
+            Stay Smart.<br>
+            Stay Safe with <span>ScamShield.</span>
+        </h1>
+
+        <p>
+            Worried about online scams, UPI fraud, phishing messages
+            or cyber threats? Ask ScamShield. Get simple answers and
+            learn how to protect yourself in the digital world.
+        </p>
+
+    </section>
+
+
+    <!-- CHATBOT SECTION -->
+    <main class="chat-section container">
+
+        <div class="chat-card">
+
+            <!-- CHAT HEADER -->
+            <div class="chat-header">
+
+                <div class="bot-info">
+
+                    <div class="bot-avatar">
+                        🛡️
+                    </div>
+
+                    <div>
+                        <h3>ScamShield Assistant</h3>
+                        <p>● Online and ready to help</p>
+                    </div>
+
+                </div>
+
+                <button id="clearBtn" class="clear-btn" type="button">
+                    ↻ Clear chat
+                </button>
+
+            </div>
+
+
+            <!-- CHAT MESSAGES -->
+            <div
+                id="chatMessages"
+                class="chat-messages"
+                aria-live="polite"
+                aria-label="Chat conversation"
+            >
+
+                <!-- WELCOME MESSAGE -->
+                <div class="message bot">
+
+                    <div class="message-avatar">
+                        🛡️
+                    </div>
+
+                    <div class="message-content">
+                        Hello! Welcome to ScamShield. 👋
+
+                        I am your cyber safety assistant.
+
+                        You can ask me about UPI fraud, phishing,
+                        password security, online shopping scams,
+                        social media safety and much more.
+
+                        How can I help you stay safe today?
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK QUESTIONS -->
+            <div class="suggestions">
+
+                <p>✨ Try asking me:</p>
+
+                <div class="suggestion-list">
+
+                    <button class="suggestion" type="button">
+                        What is UPI fraud?
+                    </button>
+
+                    <button class="suggestion" type="button">
+                        How to identify phishing?
+                    </button>
+
+                    <button class="suggestion" type="button">
+                        Password safety tips
+                    </button>
+
+                    <button class="suggestion" type="button">
+                        Report cybercrime
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHAT INPUT -->
+            <form id="chatForm" class="chat-input">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask anything about cyber safety..."
+                    autocomplete="off"
+                    aria-label="Type your question"
+                    required
+                >
+
+                <button type="submit" aria-label="Send message">
+                    ➤
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="features container">
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🔍</div>
+
+            <h3>Detect Online Scams</h3>
+
+            <p>
+                Learn how to identify fake websites, suspicious
+                links, fraudulent calls and phishing messages.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🔐</div>
+
+            <h3>Protect Your Identity</h3>
+
+            <p>
+                Understand passwords, OTP protection, privacy
+                settings and safe online practices.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🚨</div>
+
+            <h3>Know What To Do</h3>
+
+            <p>
+                Learn the steps to take when you encounter
+                cyber fraud and how to report incidents.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Made with 💚 for a safer digital India.
+        </p>
+
+        <p>
+            ScamShield | Cyber Safety Awareness Chatbot
+        </p>
+
+        <p>
+            In India, report cyber financial fraud by calling
+            <span>1930</span> or visiting
+            <span>cybercrime.gov.in</span>.
+        </p>
+
+        <p>
+            © 2026 ScamShield. Educational project.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
