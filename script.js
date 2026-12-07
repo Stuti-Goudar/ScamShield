@@ -17,6 +17,28 @@ const STORAGE_KEY = "scamshield_chat_history";
    ========================================== */
 
 const faqs = [
+    
+{
+    question: "Hello",
+    aliases: ["hello", "hi", "hey", "hii", "hiii", "good morning", "good afternoon", "good evening"],
+    answer: "Hello! 👋 Welcome to ScamShield. I am your Cyber Safety Assistant. I can help you learn about online scams, UPI fraud, phishing, password safety and cybercrime reporting. What would you like to know?"
+},
+{
+    question: "How are you?",
+    aliases: ["how are you", "how r u", "how are you doing", "how are u"],
+    answer: "I'm doing great! 😊 I'm ready to help you stay safe online. Ask me anything about cybersecurity!"
+},
+{
+    question: "Thank you",
+    aliases: ["thank you", "thanks", "thank u", "thx"],
+    answer: "You're welcome! 😊 Stay alert, stay informed and stay safe online. Remember: Think before you click!"
+},
+{
+    question: "Bye",
+    aliases: ["bye", "goodbye", "see you", "see you later", "take care"],
+    answer: "Goodbye! 👋 Thank you for using ScamShield. Stay cyber-safe, never share your OTP or PIN, and remember to think before you click. See you again! 🌐"
+}
+
 
     {
         question: "What is cybersecurity?",
