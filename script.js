@@ -37,7 +37,7 @@ const faqs = [
     question: "Bye",
     aliases: ["bye", "goodbye", "see you", "see you later", "take care"],
     answer: "Goodbye! 👋 Thank you for using ScamShield. Stay cyber-safe, never share your OTP or PIN, and remember to think before you click. See you again! 🌐"
-}
+},
 
 
     {
